@@ -1,6 +1,6 @@
 Alunos Participantes:
 
-Victor Hugo Rodrigues de Oliveira
-Pedro Henrique da Silva
-Ricardo Wagner Mori Moreira
-Victor Hugo Silva Garcia
+1. Victor Hugo Rodrigues de Oliveira
+2. Pedro Henrique da Silva
+3. Ricardo Wagner Mori Moreira
+4. Victor Hugo Silva Garcia
